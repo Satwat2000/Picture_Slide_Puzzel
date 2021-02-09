@@ -1,6 +1,8 @@
 
 # Pygame template - skeleton for a new pygame project
 import pygame, random, process, animation, time
+import utils.transport
+import utils.session
 imsize = 160
 ratio = imsize/100
 x,y = (20,20)
